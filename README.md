@@ -8,7 +8,7 @@ Ik ben Tarzan. Ik ben al 4 jaar bezig met development en 2 jaar met mapping en h
 | --- | --- |
 | **3D en props** | Props bouwen en aanpassen in Blender, zoals een parkeerautomaat, vuurwerkstand en bankjes |
 | **MLO's** | Interieurs en gebouwen op maat, zoals gang-MLO's, clubs, winkels en bedrijven |
-| **Mapping** | Gebouwen en locaties inrichten en aanpassen, zoals de Rebel Club en de ijsbaan |
+| **Mapping** | Gebouwen en locaties inrichten en aanpassen, zoals de ijsbaan |
 | **Branding** | 3D-logo's, borden en texturen in de stijl van een server |
 | **Scripts** | Lua voor FiveM, met ESX, oxmysql en configbestanden |
 | **UI** | Menu's en schermen in HTML, CSS en JavaScript |
@@ -63,16 +63,6 @@ Betonnen bankjes met logo en reclameposters, in Blender en op straat.
   <img src="bankje-straat.jpg" width="49%" alt="bankje-straat">
 </p>
 
-## Rebel Club
-
-Balie, liften en lobby met eigen branding en koperkleurige details.
-
-<p>
-  <img src="rebel-club-balie.jpg" width="49%" alt="rebel-club-balie">
-  <img src="rebel-club-liften.jpg" width="49%" alt="rebel-club-liften">
-  <img src="rebel-club-lobby.jpg" width="49%" alt="rebel-club-lobby">
-</p>
-
 ## Weg en verkeer
 
 Snelwegborden, een geluidsscherm langs de snelweg en een verkeersbord.
@@ -100,7 +90,3 @@ Een plant als prop, als render en in de Blender-weergave.
   <img src="poppy-plant.jpg" width="49%" alt="poppy-plant">
   <img src="poppy-plant-blender.jpg" width="49%" alt="poppy-plant-blender">
 </p>
-
-## Over dit werk
-
-Sommige onderdelen zijn aangepaste versies van bestaande GTA V- of FiveM-modellen en -maps. De Rebel Club is gebaseerd op een map van NTeam (Mile High).
