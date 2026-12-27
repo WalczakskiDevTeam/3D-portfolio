@@ -7,11 +7,14 @@ Ik ben Tarzan. Ik ben al 4 jaar bezig met development en 2 jaar met mapping en h
 | Onderdeel | Wat ik doe |
 | --- | --- |
 | **3D en props** | Props bouwen en aanpassen in Blender, zoals een parkeerautomaat, vuurwerkstand en bankjes |
+| **MLO's** | Interieurs en gebouwen op maat, zoals gang-MLO's, clubs, winkels en bedrijven |
 | **Mapping** | Gebouwen en locaties inrichten en aanpassen, zoals de Rebel Club en de ijsbaan |
 | **Branding** | 3D-logo's, borden en texturen in de stijl van een server |
 | **Scripts** | Lua voor FiveM, met ESX, oxmysql en configbestanden |
 | **UI** | Menu's en schermen in HTML, CSS en JavaScript |
 | **Versiebeheer** | GitHub en GitLab |
+
+De foto's hieronder zijn een selectie. Ik kan ook ander werk op aanvraag maken, zoals een gang-MLO, een eigen interieur, props of branding in de stijl van je server.
 
 ## Uitgelicht: Prism Parking
 
