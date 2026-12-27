@@ -1,6 +1,25 @@
-# 3D-werk
+# Tarzan | 3D-werk en development voor FiveM
+
+Ik ben Tarzan. Ik ben al 4 jaar bezig met development en 2 jaar met mapping en het maken van assets voor FiveM. Op deze pagina staan voorbeelden van mijn werk.
+
+## Wat ik kan
+
+| Onderdeel | Wat ik doe |
+| --- | --- |
+| **3D en props** | Props bouwen en aanpassen in Blender, zoals een parkeerautomaat, vuurwerkstand en bankjes |
+| **Mapping** | Gebouwen en locaties inrichten en aanpassen, zoals de Rebel Club en de ijsbaan |
+| **Branding** | 3D-logo's, borden en texturen in de stijl van een server |
+| **Scripts** | Lua voor FiveM, met ESX, oxmysql en configbestanden |
+| **UI** | Menu's en schermen in HTML, CSS en JavaScript |
+| **Versiebeheer** | GitHub en GitLab |
+
+## Uitgelicht: Prism Parking
+
+De blauwe parkeerautomaat is onderdeel van een parkeersysteem. In dit project komen 3D, UI en Lua samen: spelers openen bij de automaat een garagemenu waarin ze hun voertuigen bekijken, zoeken, als favoriet opslaan en ophalen.
 
 ## Vuurwerkstand
+
+Een complete verkoopstand met luifel, schappen, producten, prijslijst en posters. Links geplaatst in de wereld, rechts in Blender.
 
 <p>
   <img src="vuurwerkstand-2.jpg" width="49%" alt="vuurwerkstand-2">
@@ -8,6 +27,8 @@
 </p>
 
 ## Parkeren
+
+Een digitale parkeerautomaat, een parkeerhokje bij dag en nacht en een parkeerpaal met scherm en toetsen.
 
 <p>
   <img src="parkeerautomaat-1.jpg" width="49%" alt="parkeerautomaat-1">
@@ -21,6 +42,8 @@
 
 ## Geldautomaten en computers
 
+Geldautomaten, laptops en schermen in dezelfde huisstijl, met 3D-logo's en eigen schermontwerpen.
+
 <p>
   <img src="geldautomaten.jpg" width="49%" alt="geldautomaten">
   <img src="geldautomaat.jpg" width="49%" alt="geldautomaat">
@@ -28,6 +51,8 @@
 </p>
 
 ## Bankjes
+
+Betonnen bankjes met logo en reclameposters, in Blender en op straat.
 
 <p>
   <img src="bankje-1.jpg" width="49%" alt="bankje-1">
@@ -37,6 +62,8 @@
 
 ## Rebel Club
 
+Balie, liften en lobby met eigen branding en koperkleurige details.
+
 <p>
   <img src="rebel-club-balie.jpg" width="49%" alt="rebel-club-balie">
   <img src="rebel-club-liften.jpg" width="49%" alt="rebel-club-liften">
@@ -44,6 +71,8 @@
 </p>
 
 ## Weg en verkeer
+
+Snelwegborden, een geluidsscherm langs de snelweg en een verkeersbord.
 
 <p>
   <img src="snelwegborden.jpg" width="49%" alt="snelwegborden">
@@ -53,6 +82,8 @@
 
 ## IJsbaan
 
+Een ijsbaan met kerstboom, kraampjes en verlichting, en bijpassende schaatsen.
+
 <p>
   <img src="ijsbaan.jpg" width="49%" alt="ijsbaan">
   <img src="schaatsen.jpg" width="49%" alt="schaatsen">
@@ -60,11 +91,13 @@
 
 ## Poppy plant
 
+Een plant als prop, als render en in de Blender-weergave.
+
 <p>
   <img src="poppy-plant.jpg" width="49%" alt="poppy-plant">
   <img src="poppy-plant-blender.jpg" width="49%" alt="poppy-plant-blender">
 </p>
 
----
+## Over dit werk
 
 Sommige onderdelen zijn aangepaste versies van bestaande GTA V- of FiveM-modellen en -maps. De Rebel Club is gebaseerd op een map van NTeam (Mile High).
