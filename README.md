@@ -20,6 +20,21 @@ De foto's hieronder zijn een selectie. Ik kan ook ander werk op aanvraag maken, 
 
 De blauwe parkeerautomaat is onderdeel van een parkeersysteem. In dit project komen 3D, UI en Lua samen: spelers openen bij de automaat een garagemenu waarin ze hun voertuigen bekijken, zoeken, als favoriet opslaan en ophalen.
 
+## Gang-MLO
+
+Een gang-locatie met buitenterrein, loods met basketbalveld, lounge met bar en speeltafels, vergaderruimte, arcadehal, wapenkamer en kelder met cel.
+
+<p>
+  <img src="mlo-buiten.jpg" width="49%" alt="mlo-buiten">
+  <img src="mlo-loods.jpg" width="49%" alt="mlo-loods">
+  <img src="mlo-lounge.jpg" width="49%" alt="mlo-lounge">
+  <img src="mlo-vergaderruimte.jpg" width="49%" alt="mlo-vergaderruimte">
+  <img src="mlo-arcade-1.jpg" width="49%" alt="mlo-arcade-1">
+  <img src="mlo-arcade-2.jpg" width="49%" alt="mlo-arcade-2">
+  <img src="mlo-wapenkamer.jpg" width="49%" alt="mlo-wapenkamer">
+  <img src="mlo-kelder.jpg" width="49%" alt="mlo-kelder">
+</p>
+
 ## Vuurwerkstand
 
 Een complete verkoopstand met luifel, schappen, producten, prijslijst en posters. Links geplaatst in de wereld, rechts in Blender.
